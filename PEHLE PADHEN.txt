@@ -1,0 +1,50 @@
+PIZZA PEDDLER POS - AASAN GUIDE
+================================
+
+PEHLI BAAR (sirf ek baar):
+  1. "SETUP.bat" par double-click karein.
+  2. Jab "SETUP POORA HUA" likha aaye, window band kar dein.
+     (Internet chahiye. Node.js nahi hoga to wo khud nodejs.org khol dega.)
+
+PEHLI BAAR POS KHULNE PAR:
+  "Ye POS kaun se outlet par hai?" screen aayegi. Apna outlet (Mango / Dhatkidih ya naya) chunein,
+  address aur phone bharein, Save karein. Ye ek baar hi karna hai. Baad mein "Settings" se naam/address badal sakte hain.
+  Har bill ka number outlet ke code se shuru hoga, jaise MNG-1001.
+
+ROZ DUKAN KHOLTE WAQT:
+  1. "START-POS.bat" par double-click karein.
+  2. 10 second mein POS browser mein khul jayega.
+  3. Kaali window ko BAND MAT KAREIN (minimize kar sakte hain).
+
+DUKAN BAND KARTE WAQT:
+  Kaali window ko close kar dein. Bas.
+
+BILL BANANE KA TAREEKA:
+  - Menu se item tap karein (dobara tap = quantity badhegi).
+  - Cash mein "Customer ne diye" daalein, wapas kitna dena hai wo dikh jayega.
+  - "Confirm & Print Bill" dabayein (ya keyboard par F9).
+  - Menu search ke liye keyboard par "/" dabayein.
+
+GALTI HO GAYI?
+  - Galat bill: "Orders" screen > bill kholein > "Cancel bill". Stock wapas jud jayega.
+  - Bill dobara chahiye: "Orders" > bill > "Reprint bill".
+  - Maal aaya: "Inventory" > "+ Stock in".
+  - Maal kharab / gir gaya: "Inventory" > "Wastage".
+
+ONLINE (WEBSITE) ORDER:
+  Website ka order apne aap stock se kat jata hai (Orders screen mein "website" likha dikhega).
+  Agar staff se accept karwana ho: server\.env mein WEBSITE_ORDERS_MODE=accept likhein, tab
+  upar "Online" button par laal number aayega aur "Accept & Print KOT" dabana hoga.
+
+BACKUP:
+  - START-POS.bat har baar chalne par apne aap backup leta hai ("backups" folder).
+  - Kabhi bhi alag se lene ke liye "BACKUP-DATA.bat" chalayein.
+  - "backups" folder ko pen drive / Google Drive mein copy karte rahein.
+
+PRINTER:
+  Thermal printer ko Windows ka default printer rakhein. Upar "80mm / 58mm" chunein.
+  Chrome ke print box mein Margins = None rakhein.
+
+POS NAHI KHUL RAHA?
+  - Upar laal patti dikhe: START-POS.bat dobara chalayein.
+  - Phir bhi na chale: kaali window ki aakhri line photo kheench kar bhej dein.
